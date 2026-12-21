@@ -78,4 +78,4 @@ A、B 两根探针的间距就是外部回差区间。
 ---
 
 项目页面：https://yunshengcyc-coder.github.io/water-level-controller/  
-作品集：https://yunshengcyc-coder.github.io/
+项目记录：https://yunshengcyc-coder.github.io/
